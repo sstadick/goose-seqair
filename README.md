@@ -7,7 +7,7 @@ supplies shared BGZF reading/writing, backed by
 [goose-deflate](https://github.com/sstadick/goose-deflate). Small native kernels
 handle base packing/unpacking and packed rANS decoding. No htslib or Rust runtime dependency.
 
-**[API and executable examples](API.md)** · **[Performance baseline](bench/README.md)**
+**[Usage guide](https://sstadick.github.io/gooseverse/goose-seqair/) · [API reference](https://sstadick.github.io/gooseverse/goose-seqair/api/)** · **[Performance baseline](bench/README.md)**
 
 Reads BAM sequentially or loads regions through **BAI/CSI indexes**, then
 links retained mates and produces raw pileup columns. Indexed queries reuse
