@@ -199,9 +199,9 @@ and are deliberately omitted from this table. Rust uses opt-level 3,
 target-cpu=native and the Clang linker; native Cargo dependencies use the same
 C flags. Goose's `-O2` below is frontend inlining, not native optimization.
 
-The CRAM benchmark currently needs the sibling `../goose-bio` checkout with
-its indexed FASTA reader and the unreleased `../goose-simd` changes.
-Build the pinned Seqair consumer, then run:
+The CRAM benchmark imports the indexed FASTA reader and SIMD routines from
+the release tags in `bench/cram.goose`. Build the pinned Rust Seqair consumer
+and run both implementations on the same input.
 
 ```sh
 CC=clang CFLAGS='-O3 -march=native' \

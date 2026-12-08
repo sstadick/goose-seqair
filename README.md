@@ -304,7 +304,7 @@ After opening the FASTA and creating `source`, stream with
 `store.columns()` and `store.record()` as for BAM. Region loading is sequential,
 requires coordinate-sorted input, and links retained mates. Reopen before an
 independent query. The [CRAM benchmark](bench/cram.goose) has complete imports
-and a working faidx adapter using goose-bio v0.4.1; no sibling Bio checkout is needed.
+and a working faidx adapter using goose-bio v0.4.2; no sibling Bio checkout is needed.
 
 For indexed access, open a matching plain or gzip/BGZF CRAI with
 `cram_index::Index.open`, select a region with
